@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros — Axolotl Discovery</title>
+<meta name="description" content="Quiénes somos, cómo trabajamos y las conferencias donde compartimos nuestro trabajo en docking molecular y bioinformática.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Nosotros — Axolotl Discovery">
+<meta property="og:description" content="Quiénes somos, cómo trabajamos y las conferencias donde compartimos nuestro trabajo en docking molecular y bioinformática.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://axolotldiscovery.com/nosotros/">
+<link rel="icon" type="image/png" href="/assets/logo-icono.png">
+<link rel="canonical" href="https://axolotldiscovery.com/nosotros/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/sitio.css">
+</head>
+<body>
+<!-- Barra superior y pie: se repiten en las seis páginas (ver README.md) -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/assets/logo-blanco.png" alt="">
+      <span>Axolotl Discovery</span>
+    </a>
+    <nav class="links" id="menu" aria-label="Principal">
+      <a href="/nosotros/" aria-current="page">Nosotros</a>
+      <a href="/descargas/">Descargas</a>
+      <a href="/servicios/">Servicios</a>
+      <a href="/contacto/">Contacto</a>
+    </nav>
+    <a class="nav-cta" href="/servicios/#cotiza">Cotizar</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero-pagina">
+  <div class="wrap">
+    <p class="eyebrow">Nosotros</p>
+    <h1 class="titulo-xl">Ciencia computacional hecha en Puebla.</h1>
+    <p class="sub">Somos un equipo de bioinformática que trabaja con herramientas libres y métodos reproducibles. Hacemos docking molecular, dinámica molecular y diseño de primers para grupos de investigación, laboratorios y estudiantes de tesis.</p>
+  </div>
+</section>
+
+<section class="oscuro" style="padding-top:0">
+  <div class="wrap">
+    <div class="cards-oscuras">
+      <div class="card-osc"><h3>Todo reproducible</h3><p>Entregamos la metodología completa, con versiones y parámetros, para que puedas citarla y repetirla.</p></div>
+      <div class="card-osc"><h3>Herramientas libres</h3><p>Vina, smina, AutoDock4, RDKit y PDBFixer. Nada que te amarre a una licencia de pago.</p></div>
+      <div class="card-osc"><h3>También enseñamos</h3><p>Talleres para grupos de investigación y software gratuito para estudiantes y profesores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Cómo trabajamos.</h2>
+      <p class="sub">El mismo flujo estandarizado y reproducible en cada proyecto.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso"><div class="num">1</div><div class="label">Estructura del receptor</div><div class="det">PDB o AlphaFold2</div></div>
+      <div class="paso"><div class="num">2</div><div class="label">Limpieza y PDBQT</div><div class="det">Cadenas, cofactores, hidrógenos</div></div>
+      <div class="paso"><div class="num">3</div><div class="label">Ligandos y caja</div><div class="det">3D, cargas, grid box</div></div>
+      <div class="paso"><div class="num">4</div><div class="label">Docking</div><div class="det">Vina, smina o AD4</div></div>
+      <div class="paso"><div class="num">5</div><div class="label">Interacciones y figuras</div><div class="det">Puentes de H, π, salinos</div></div>
+      <div class="paso"><div class="num">6</div><div class="label">Reporte final</div><div class="det">Listo para tu tesis</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="conferencias" class="oscuro">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Conferencias.</h2>
+      <p class="sub">Compartimos lo que hacemos en charlas y presentaciones. Así fueron.</p>
+    </div>
+
+    <div id="conferencias-carrusel" class="carrusel" role="region" aria-roledescription="carrusel" aria-label="Fotos de nuestras conferencias" style="display:none;">
+      <div id="conferencias-pista" class="car-pista" tabindex="0"></div>
+      <button type="button" class="car-btn prev" id="conferencias-prev" aria-label="Foto anterior">&#8249;</button>
+      <button type="button" class="car-btn next" id="conferencias-next" aria-label="Foto siguiente">&#8250;</button>
+      <div id="conferencias-puntos" class="car-puntos"></div>
+    </div>
+
+    <div id="conferencias-vacio" class="proyectos-vacio" style="display:none;">
+      Pronto compartiremos aquí fotos de nuestras conferencias.
+    </div>
+  </div>
+</section>
+
+<section class="gris">
+  <div class="wrap cta-franja">
+    <div>
+      <h2>¿Damos una charla en tu facultad?</h2>
+      <p style="color:var(--gray-500)">Escríbenos y armamos una sesión a la medida de tu grupo.</p>
+    </div>
+    <a class="btn btn-primary" href="/contacto/">Contáctanos</a>
+  </div>
+</section>
+</main>
+
+<footer id="pie">
+  <div class="wrap">
+    <div class="fila">
+      <div class="marca"><img src="/assets/logo-blanco.png" alt="">Axolotl Discovery</div>
+      <div>Correo: <a href="mailto:contacto@axolotldiscovery.com">contacto@axolotldiscovery.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;GitHub: <a href="https://github.com/Axolotl-Discovery" target="_blank" rel="noopener">Axolotl-Discovery</a></div>
+    </div>
+    <div class="legal">
+      <span>© <span id="year"></span> Axolotl Discovery. Docking molecular y drug discovery computacional.</span>
+      <span>Puebla, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/comun.js"></script>
+<script src="/assets/js/conferencias.js"></script>
+
+</body>
+</html>

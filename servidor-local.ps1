@@ -4,7 +4,7 @@ $root = [IO.Path]::GetFullPath((Split-Path -Parent $MyInvocation.MyCommand.Path)
 $mime = @{
   '.html' = 'text/html; charset=utf-8'; '.js' = 'application/javascript; charset=utf-8'
   '.json' = 'application/json; charset=utf-8'; '.css' = 'text/css; charset=utf-8'
-  '.png' = 'image/png'; '.jpg' = 'image/jpeg'; '.jpeg' = 'image/jpeg'; '.svg' = 'image/svg+xml'
+  '.png' = 'image/png'; '.webp' = 'image/webp'; '.jpg' = 'image/jpeg'; '.jpeg' = 'image/jpeg'; '.svg' = 'image/svg+xml'
   '.pdb' = 'text/plain; charset=utf-8'; '.md' = 'text/plain; charset=utf-8'; '.txt' = 'text/plain; charset=utf-8'
 }
 $port = 8000

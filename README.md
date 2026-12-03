@@ -1,5 +1,30 @@
 # Sitio web — Axolotl Discovery
 
+## Estructura del sitio (multipágina)
+
+Sitio estático, sin build. Cada página vive en su carpeta con un `index.html` y se sirve como `/carpeta/`
+(Cloudflare y GitHub Pages lo resuelven solos):
+
+| Ruta | Archivo | Contenido |
+|---|---|---|
+| `/` | `index.html` | Portada, enlaces a redes y "Tres caminos" |
+| `/nosotros/` | `nosotros/index.html` | Empresa, cómo trabajamos y conferencias |
+| `/descargas/` | `descargas/index.html` | Software (desde `educacion.json`) y precios |
+| `/servicios/` | `servicios/index.html` | Paquetes, metales, dinámica, primers, portafolio y cotizador |
+| `/contacto/` | `contacto/index.html` | Correo, ubicación y GitHub |
+| `/terminos-tesis/` | `terminos-tesis/index.html` | Términos de la edición Tesis |
+
+- Estilos comunes: `assets/css/sitio.css`. Scripts: `assets/js/` (`comun.js` en todas; `metales`, `portafolio`,
+  `descargas`, `conferencias`, `cotizar` y `precios` solo donde se usan).
+- La barra superior y el pie **se repiten en cada página** (no hay build). Si cambias un enlace del menú o un dato del pie,
+  cámbialo en los seis `index.html`.
+- Para añadir una página: crea `nueva/index.html` copiando una existente, agrégala al menú y a `sitemap.xml`.
+- Las rutas de los JSON pueden escribirse como `assets/...` o `./assets/...`: el sitio las convierte a rutas absolutas.
+- **Redes sociales:** en `index.html` y `contacto/index.html` hay un bloque `class="sigue" hidden` con marcadores
+  `REEMPLAZAR-URL-LINKEDIN` / `REEMPLAZAR-URL-FACEBOOK`. Pon las URL reales y quita `hidden`.
+- **Precios del software:** están escritos en `descargas/index.html` y en `assets/js/precios.js` (valores 1 año / 3 años).
+- Tipografía de títulos: Michroma (Google Fonts), alternativa libre a Anurati.
+
 
 ## Axolotl for Education
 
