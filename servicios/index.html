@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios — Axolotl Discovery</title>
+<meta name="description" content="Paquetes de docking molecular, docking con metales, dinámica molecular, diseño de primers para PCR y portafolio de proyectos. Cotiza en línea.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Servicios — Axolotl Discovery">
+<meta property="og:description" content="Paquetes de docking molecular, docking con metales, dinámica molecular, diseño de primers para PCR y portafolio de proyectos. Cotiza en línea.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://axolotldiscovery.com/servicios/">
+<link rel="icon" type="image/png" href="/assets/logo-icono.png">
+<link rel="canonical" href="https://axolotldiscovery.com/servicios/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/sitio.css">
+</head>
+<body>
+<!-- Barra superior y pie: se repiten en las seis páginas (ver README.md) -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/assets/logo-blanco.png" alt="">
+      <span>Axolotl Discovery</span>
+    </a>
+    <nav class="links" id="menu" aria-label="Principal">
+      <a href="/nosotros/">Nosotros</a>
+      <a href="/descargas/">Descargas</a>
+      <a href="/servicios/" aria-current="page">Servicios</a>
+      <a href="/contacto/">Contacto</a>
+    </nav>
+    <a class="nav-cta" href="/servicios/#cotiza">Cotizar</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero-pagina" style="padding-bottom:56px">
+  <div class="wrap">
+    <p class="eyebrow">Servicios</p>
+    <h1 class="titulo-xl">Lo hacemos por ti.</h1>
+    <p class="sub">Todo trabajo de docking incluye lo necesario para publicarlo: figuras, controles y un documento de análisis. Precios en pesos mexicanos, más IVA si aplica.</p>
+    <nav class="chips" aria-label="Secciones de servicios">
+      <a href="#paquetes">Paquetes</a><a href="#metales">Metales</a><a href="#dinamica-molecular">Dinámica molecular</a><a href="#primers">Primers PCR</a><a href="#portafolio">Portafolio</a><a href="#cotiza">Cotizar</a>
+    </nav>
+  </div>
+</section>
+
+<section class="gris">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Todo trabajo de docking incluye lo necesario para publicarlo.</h2>
+    </div>
+    <div class="incluye">
+      <div>
+        <div class="cifra">5–10</div>
+        <h3>Figuras profesionales</h3>
+        <p>Poses, interacciones y superficies listas para tu tesis o artículo.</p>
+      </div>
+      <div>
+        <div class="cifra">2–5</div>
+        <h3>Controles</h3>
+        <p>Positivos y negativos en total, para que tus resultados tengan contra qué compararse.</p>
+      </div>
+      <div>
+        <div class="cifra">1</div>
+        <h3>Documento de análisis</h3>
+        <p>Metodología, resultados y una discusión breve con mini revisión bibliográfica.</p>
+      </div>
+      <div>
+        <div class="cifra">$0</div>
+        <h3>Preparación de ligandos</h3>
+        <p>Sin costo extra, con asesoría para elegirlos si todavía no los tienes definidos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="paquetes">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Elige tu paquete.</h2>
+      <p class="sub">Según cuántas dianas (proteínas objetivo) y cuántos ligandos quieras evaluar. Precios en pesos mexicanos (MXN) y más IVA, si aplica.</p>
+    </div>
+
+    <div class="grupo">
+      <h3>Una diana</h3>
+      <p>Para estudiar a fondo una sola proteína.</p>
+      <div class="comparador" style="background: var(--gray-100);">
+        <div class="modelo">
+          <h4>Ajolote Explorador</h4>
+          <p class="alcance">1 diana, hasta 5 ligandos.</p>
+          <div class="precio">$1,200<small>MXN más IVA</small></div>
+          <p class="nota">Ideal como primer acercamiento.</p>
+          <button class="btn btn-primary choose" data-pkg="Ajolote Explorador">Elegir</button>
+        </div>
+        <div class="modelo">
+          <h4>Ajolote Certero</h4>
+          <p class="alcance">1 diana, hasta 10 ligandos.</p>
+          <div class="precio">$2,000<small>MXN más IVA</small></div>
+          <p class="nota">Cribado ampliado de una sola diana.</p>
+          <button class="btn btn-primary choose" data-pkg="Ajolote Certero">Elegir</button>
+        </div>
+        <div class="modelo">
+          <h4>Ajolote a la Medida</h4>
+          <p class="alcance">1 diana, 15 ligandos en adelante.</p>
+          <div class="precio texto">Cotización</div>
+          <p class="nota">Volumen alto, precio negociable.</p>
+          <button class="btn btn-secundario choose" data-pkg="Ajolote a la Medida">Cotizar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <h3>Varias dianas</h3>
+      <p>Para comparar tus ligandos contra varias proteínas a la vez.</p>
+      <div class="comparador dos" style="background: var(--gray-100);">
+        <div class="modelo">
+          <h4>Quinto Sol</h4>
+          <p class="alcance">Cribado en 5 dianas, hasta 5 ligandos por diana.</p>
+          <div class="precio">$2,500<small>MXN más IVA</small></div>
+          <p class="nota">Multi-diana, alcance medio.</p>
+          <button class="btn btn-primary choose" data-pkg="Quinto Sol">Elegir</button>
+        </div>
+        <div class="modelo">
+          <h4>Xochimilco</h4>
+          <p class="alcance">Cribado en 10 dianas, de 5 a 10 ligandos por diana.</p>
+          <div class="precio">$3,000<small>MXN más IVA</small></div>
+          <p class="nota">Multi-diana, alcance amplio.</p>
+          <button class="btn btn-primary choose" data-pkg="Xochimilco">Elegir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <h3>Sin estructura experimental</h3>
+      <p>Cuando tu proteína todavía no tiene estructura cristalográfica.</p>
+      <div class="comparador uno" style="background: var(--gray-100);">
+        <div class="modelo">
+          <h4>Alebrije</h4>
+          <p class="alcance" style="max-width:520px">Modelado del receptor con AlphaFold2 y docking de hasta 5 ligandos. Incluye análisis de fiabilidad del modelo mediante análogos estructurales.</p>
+          <div class="precio">$2,000<small>MXN más IVA</small></div>
+          <p class="nota">Modelado + docking en un solo paquete.</p>
+          <button class="btn btn-primary choose" data-pkg="Alebrije">Elegir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <h3>Cribado virtual</h3>
+      <p>Para encontrar candidatos entre cientos o miles de compuestos.</p>
+      <div class="comparador uno" style="background: var(--gray-100);">
+        <div class="modelo">
+          <h4>Cenote</h4>
+          <p class="alcance" style="max-width:560px">Docking de una biblioteca completa contra tu diana: la tuya o productos naturales de la base abierta COCONUT. Te entregamos los mejores candidatos ordenados, con sus interacciones y figuras.</p>
+          <div class="precio texto">Cotización</div>
+          <p class="nota">El precio depende del tamaño de la biblioteca.</p>
+          <button class="btn btn-secundario choose" data-pkg="Cribado virtual">Cotizar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="metales" class="oscuro">
+  <div class="wrap">
+    <div class="metales">
+      <div>
+        <h2 class="titulo-l">Docking con metales.</h2>
+        <p class="desc">Complejos de vanadio, platino, rutenio o cobre que los programas de docking comunes no saben acoplar. Nosotros parametrizamos el metal y los dockeamos.</p>
+        <ul>
+          <li>AutoDock4 con parámetros del metal basados en el Universal Force Field.</li>
+          <li>Cargas parciales que conservan la carga formal del complejo.</li>
+          <li>Archivo de parámetros listo para tu sección de métodos.</li>
+        </ul>
+        <p class="aviso">Son parámetros genéricos: sirven para comparar poses y sitios entre sí. Recomendamos validar con dinámica molecular.</p>
+        <button class="btn btn-primary choose" data-pkg="Docking con metales">Cotizar docking con metales</button>
+      </div>
+      <div class="tabla" role="group" aria-label="Ejemplos de metales que dockeamos">
+        <button type="button" class="elemento activo" aria-pressed="true" data-capas="2,8,11,2">
+          <span class="arriba"><span class="z">23</span><span class="ox"><b>+5</b><br>+4<br>+3<br>+2</span></span>
+          <span class="sim">V</span>
+          <span class="nom">Vanadio</span>
+          <span class="masa">50.942</span>
+          <span class="conf">[Ar] 3d³ 4s²</span>
+        </button>
+        <button type="button" class="elemento" aria-pressed="false" data-capas="2,8,18,1">
+          <span class="arriba"><span class="z">29</span><span class="ox"><b>+2</b><br>+1</span></span>
+          <span class="sim">Cu</span>
+          <span class="nom">Cobre</span>
+          <span class="masa">63.546</span>
+          <span class="conf">[Ar] 3d¹⁰ 4s¹</span>
+        </button>
+        <button type="button" class="elemento" aria-pressed="false" data-capas="2,8,18,15,1">
+          <span class="arriba"><span class="z">44</span><span class="ox">+4<br><b>+3</b><br>+2</span></span>
+          <span class="sim">Ru</span>
+          <span class="nom">Rutenio</span>
+          <span class="masa">101.07</span>
+          <span class="conf">[Kr] 4d⁷ 5s¹</span>
+        </button>
+        <button type="button" class="elemento" aria-pressed="false" data-capas="2,8,18,32,17,1">
+          <span class="arriba"><span class="z">78</span><span class="ox">+4<br><b>+2</b></span></span>
+          <span class="sim">Pt</span>
+          <span class="nom">Platino</span>
+          <span class="masa">195.08</span>
+          <span class="conf">[Xe] 4f¹⁴ 5d⁹ 6s¹</span>
+        </button>
+        <p class="tabla-pie">Toca un elemento para ver su átomo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="complementos" class="gris">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Complementos para tu docking.</h2>
+      <p class="sub">Análisis extra que se suman a cualquier paquete.</p>
+    </div>
+    <div class="comparador">
+      <div class="modelo">
+        <h4>Perfil drug-likeness</h4>
+        <p class="alcance">Reglas de Lipinski y Veber, QED, alertas PAINS y accesibilidad sintética de tus ligandos.</p>
+        <p class="herramienta">Con RDKit</p>
+        <div class="precio texto">Cotización</div>
+        <p class="nota">Una tabla y una figura por lote.</p>
+        <button class="btn btn-secundario choose" data-pkg="Perfil drug-likeness">Agregar</button>
+      </div>
+      <div class="modelo">
+        <h4>Búsqueda de bolsillos</h4>
+        <p class="alcance">Detectamos y clasificamos los sitios de unión posibles cuando no se sabe dónde se une tu ligando.</p>
+        <p class="herramienta">Con fpocket</p>
+        <div class="precio texto">Cotización</div>
+        <p class="nota">Ideal para proteínas poco estudiadas.</p>
+        <button class="btn btn-secundario choose" data-pkg="Búsqueda de bolsillos">Agregar</button>
+      </div>
+      <div class="modelo">
+        <h4>Química cuántica de ligandos</h4>
+        <p class="alcance">Geometría optimizada, cargas y orbitales HOMO-LUMO de tus ligandos.</p>
+        <p class="herramienta">Con xtb y Psi4</p>
+        <div class="precio texto">Cotización</div>
+        <p class="nota">Útil para explicar la reactividad.</p>
+        <button class="btn btn-secundario choose" data-pkg="Química cuántica de ligandos">Agregar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dinamica-molecular" class="oscuro">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Confirma que la pose se queda ahí.</h2>
+      <p class="sub">Validación por dinámica molecular sobre el complejo receptor-ligando, como complemento a tu paquete de docking.</p>
+    </div>
+    <div class="dm-grid">
+      <div class="dm">
+        <div class="ns">10<small>ns</small></div>
+        <h3>Rebozo Corto</h3>
+        <p>Validación rápida de estabilidad.</p>
+        <div class="precio">$5,000 MXN <small>más IVA</small></div>
+        <button class="btn btn-secundario choose-dm" data-dm="Rebozo Corto">Agregar a mi cotización</button>
+      </div>
+      <div class="dm">
+        <div class="ns">20–50<small>ns</small></div>
+        <h3>Rebozo Largo</h3>
+        <p>Validación extendida de estabilidad.</p>
+        <div class="precio">$10,000 MXN <small>más IVA</small></div>
+        <button class="btn btn-secundario choose-dm" data-dm="Rebozo Largo">Agregar a mi cotización</button>
+      </div>
+    </div>
+    <div class="dm-grid" style="margin-top:20px">
+      <div class="dm ancho">
+        <div class="ns">ΔG</div>
+        <div>
+          <h3>Energía libre de unión por MM-GBSA</h3>
+          <p>Calculamos la ΔG de unión sobre la trayectoria de tu dinámica molecular, una estimación más confiable que el score de docking para ordenar tus ligandos. Requiere Rebozo Corto o Largo.</p>
+          <div class="precio">Cotización</div>
+          <button class="btn btn-secundario choose" data-pkg="MM-GBSA">Agregar a mi cotización</button>
+        </div>
+      </div>
+    </div>
+    <p class="aviso-oscuro">Rebozo Corto y Rebozo Largo se cotizan junto con el paquete de docking correspondiente; no lo sustituyen.</p>
+  </div>
+</section>
+
+<section id="primers" class="gris">
+  <div class="wrap">
+    <div class="primers">
+      <div>
+        <h2 class="titulo-l">Primers que funcionan a la primera.</h2>
+        <p class="desc">Diseñamos tus primers para PCR a partir de tu secuencia blanco, evaluando Tm, contenido GC, dímeros, horquillas, estructuras secundarias y especificidad. Todo con herramientas open source.</p>
+        <p class="regalo"><b>Docking de cortesía.</b> Los diseños de primers de $800 MXN o más incluyen un docking molecular sin costo adicional.</p>
+        <button class="btn btn-primary choose" data-pkg="Diseño de primers">Cotizar diseño de primers</button>
+      </div>
+      <div class="secuencia" aria-label="Ejemplo ilustrativo de una secuencia con primers forward y reverse marcados">
+        5′-GCTAAC<span class="fw">ATGGCTTCCAAGGTCTACGA</span>CCTGAAGGATCTTGGAGCCAATTCCAGGCTTGTCAACGATCTGGTTCAGCAAGATTTGGAG<span class="rv">GTCGACTTCAAGCTGGTGTC</span>ACGTTA-3′
+        <div class="leyenda"><span><i style="background:var(--rosa)"></i>Primer forward</span><span><i style="background:var(--ink)"></i>Sitio del primer reverse</span><span>Secuencia de ejemplo</span></div>
+        <div class="datos">
+          <div><b>Tm</b>Temperatura de fusión balanceada</div>
+          <div><b>%GC</b>Contenido GC en rango</div>
+          <div><b>ΔG</b>Sin dímeros ni horquillas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portafolio" class="oscuro">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Portafolio.</h2>
+      <p class="sub">Trabajos que hemos realizado para nuestros clientes. Explóralos en 3D.</p>
+    </div>
+
+    <div id="proyectos-grid" class="proyectos-grid"></div>
+
+    <div id="proyectos-vacio" class="proyectos-vacio" style="display:none;">
+      Estamos preparando nuestro portafolio. Pronto encontrarás aquí los proyectos
+      en los que hemos trabajado.
+    </div>
+  </div>
+</section>
+
+<section id="cotiza" class="gris">
+  <div class="wrap">
+    <div class="cabeza">
+      <h2 class="titulo-l">Cotiza tu proyecto.</h2>
+      <p class="sub">Cuéntanos qué necesitas y te confirmamos alcance y precio por correo.</p>
+    </div>
+
+    <form class="quote" id="quoteForm">
+      <div class="field-row">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="correo">Correo</label>
+          <input type="email" id="correo" name="correo" autocomplete="email" required>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="telefono">Teléfono (opcional)</label>
+          <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="paquete">Paquete de interés</label>
+          <select id="paquete" name="paquete">
+            <option value="Ajolote Explorador">Ajolote Explorador — 1 diana, hasta 5 ligandos ($1,200)</option>
+            <option value="Ajolote Certero">Ajolote Certero — 1 diana, hasta 10 ligandos ($2,000)</option>
+            <option value="Ajolote a la Medida">Ajolote a la Medida — 1 diana, 15+ ligandos (cotización)</option>
+            <option value="Quinto Sol">Quinto Sol — 5 dianas ($2,500)</option>
+            <option value="Xochimilco">Xochimilco — 10 dianas ($3,000)</option>
+            <option value="Alebrije">Alebrije — Modelado AlphaFold2 + docking ($2,000)</option>
+            <option value="Cribado virtual">Cenote — Cribado virtual de una biblioteca (cotización)</option>
+            <option value="Docking con metales">Docking con metales (cotización)</option>
+            <option value="Perfil drug-likeness">Perfil drug-likeness (cotización)</option>
+            <option value="Búsqueda de bolsillos">Búsqueda de bolsillos (cotización)</option>
+            <option value="Química cuántica de ligandos">Química cuántica de ligandos (cotización)</option>
+            <option value="MM-GBSA">Energía libre de unión por MM-GBSA (cotización)</option>
+            <option value="Diseño de primers">Diseño de primers para PCR (cotización)</option>
+            <option value="Taller de docking">Taller de docking (cotización)</option>
+            <option value="No estoy seguro">No estoy seguro / quiero asesoría</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="dianas">Número aproximado de dianas</label>
+          <input type="number" id="dianas" name="dianas" min="1">
+        </div>
+        <div class="field">
+          <label for="ligandos">Número aproximado de ligandos</label>
+          <input type="number" id="ligandos" name="ligandos" min="1">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="dm">¿Agregar validación por dinámica molecular? (opcional)</label>
+        <select id="dm" name="dm">
+          <option value="Ninguna">No, gracias</option>
+          <option value="Rebozo Corto">Sí — Rebozo Corto, 10 ns ($5,000)</option>
+          <option value="Rebozo Largo">Sí — Rebozo Largo, 20-50 ns ($10,000)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="notas">Cuéntanos sobre tu proyecto</label>
+        <textarea id="notas" name="notas" rows="5" placeholder="Objetivo del proyecto, receptores o ligandos que ya tengas identificados, fecha en que necesitas los resultados…"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Solicitar cotización</button>
+      <div class="form-note">
+        Al enviar se abrirá tu programa de correo con la solicitud ya redactada, lista para
+        mandar a <a href="mailto:contacto@axolotldiscovery.com">contacto@axolotldiscovery.com</a>.
+        Si no se abre, escríbenos directo a ese correo.
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer id="pie">
+  <div class="wrap">
+    <div class="fila">
+      <div class="marca"><img src="/assets/logo-blanco.png" alt="">Axolotl Discovery</div>
+      <div>Correo: <a href="mailto:contacto@axolotldiscovery.com">contacto@axolotldiscovery.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;GitHub: <a href="https://github.com/Axolotl-Discovery" target="_blank" rel="noopener">Axolotl-Discovery</a></div>
+    </div>
+    <div class="legal">
+      <span>© <span id="year"></span> Axolotl Discovery. Docking molecular y drug discovery computacional.</span>
+      <span>Puebla, México</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/comun.js"></script>
+<script src="/assets/js/metales.js"></script>
+<script src="/assets/js/portafolio.js"></script>
+<script src="/assets/js/cotizar.js"></script>
+
+</body>
+</html>

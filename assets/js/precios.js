@@ -1,0 +1,19 @@
+/* Interruptor 1 año / 3 años de la tabla de precios del software */
+(function() {
+  var botones = document.querySelectorAll('.periodo button');
+  if (!botones.length) return;
+  var P = {
+    uno:  { plus: ['$80', 'USD al año'], completo: ['$199', 'USD al año'], lab: ['$490', 'USD al año'] },
+    tres: { plus: ['$180', 'USD por 3 años · equivale a $60 al año'], completo: ['$449', 'USD por 3 años · equivale a $150 al año'], lab: ['$1,099', 'USD por 3 años · equivale a $366 al año'] }
+  };
+  function poner(modo) {
+    botones.forEach(function(b) { b.setAttribute('aria-pressed', b.getAttribute('data-modo') === modo ? 'true' : 'false'); });
+    Object.keys(P[modo]).forEach(function(k) {
+      var m = document.querySelector('[data-monto="' + k + '"]');
+      var l = document.querySelector('[data-leyenda="' + k + '"]');
+      if (m) m.textContent = P[modo][k][0];
+      if (l) l.textContent = P[modo][k][1];
+    });
+  }
+  botones.forEach(function(b) { b.addEventListener('click', function() { poner(b.getAttribute('data-modo')); }); });
+})();
