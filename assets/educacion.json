@@ -39,9 +39,11 @@
       "Docking",
       "smina / AutoDock4",
       "Windows · Linux · Mac",
-      "Pipeline de docking gratis"
+      "Próximamente al público general"
     ],
-    "descargas": [
+    "nota": "Por ahora solo está disponible para beta testers. Próximamente se lanzará al público general.",
+    "imagen": "assets/educacion/docking.png",
+    "descargas_pausadas": [
       {
         "so": "windows",
         "boton": "Descargar para Windows",
@@ -59,7 +61,7 @@
         "secundario": true
       }
     ],
-    "nota": "Windows 10/11 (usa WSL2) · Linux · internet y ~6 GB libres · la instalación tarda 15-30 min. Mac: versión en pruebas.",
-    "imagen": "assets/educacion/docking.png"
+    "enlace": "mailto:contacto@axolotldiscovery.com?subject=Solicitud%20de%20acceso%20a%20beta%20testers%20de%20Axolotl%20Docking&body=Hola%2C%20quiero%20solicitar%20acceso%20como%20beta%20tester%20de%20Axolotl%20Docking.%0A%0ANombre%3A%0AInstituci%C3%B3n%3A%0ASistema%20operativo%3A%0A%C2%BFPara%20qu%C3%A9%20la%20usar%C3%ADas%3F%20",
+    "boton": "Solicitar acceso a beta testers"
   }
 ]

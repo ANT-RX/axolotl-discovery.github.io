@@ -21,7 +21,7 @@
             return '<span class="etiqueta">' + esc(t) + '</span>';
           }).join('') + '</div>';
         }
-        var abrirHtml = h.enlace ? '<a class="abrir" href="' + esc(urlSegura(h.enlace)) + '"' + (h.descarga ? '' : ' target="_blank" rel="noopener"') + '>' + esc(h.boton || 'Abrir herramienta') + '</a>' : '';
+        var abrirHtml = h.enlace ? '<a class="abrir" href="' + esc(urlSegura(h.enlace)) + '"' + (h.descarga || /^mailto:/i.test(h.enlace) ? '' : ' target="_blank" rel="noopener"') + '>' + esc(h.boton || 'Abrir herramienta') + '</a>' : '';
         if (h.descargas && h.descargas.length) {
           // Varias descargas (una por sistema): la del sistema del visitante va rellena, las demás con borde.
           var ua = navigator.userAgent || '';

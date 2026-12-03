@@ -76,3 +76,6 @@ Solo `imagen` es obligatorio; `titulo`, `descripcion` y `alt` son opcionales. La
 propio sitio (la política de seguridad `_headers` solo permite imágenes locales). Conviene reducirlas a unos
 1600 px de ancho y menos de 500 KB cada una. La foto se recorta para llenar el marco (16:10 en escritorio,
 4:3 en celular), así que deja a las personas hacia el centro.
+
+## Cambio temporal (diciembre 2026)
+Las descargas de Axolotl Docking están deshabilitadas: la tarjeta muestra "Solicitar acceso a beta testers" (correo). Los enlaces originales quedaron en `descargas_pausadas` dentro de `assets/educacion.json`; para reactivarlos, renómbralo a `descargas` y quita `enlace`/`boton`. La versión anterior está en la rama `respaldo-2026-12-03`.
