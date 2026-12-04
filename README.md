@@ -13,6 +13,7 @@ Sitio estático, sin build. Cada página vive en su carpeta con un `index.html` 
 | `/servicios/` | `servicios/index.html` | Paquetes, metales, dinámica, primers, portafolio y cotizador |
 | `/contacto/` | `contacto/index.html` | Correo, ubicación y GitHub |
 | `/terminos-tesis/` | `terminos-tesis/index.html` | Términos de la edición Tesis |
+| `/privacidad/` | `privacidad/index.html` | Privacidad y uso de datos (enlazada desde el pie de todas las páginas) |
 
 - Estilos comunes: `assets/css/sitio.css`. Scripts: `assets/js/` (`comun.js` en todas; `metales`, `portafolio`,
   `descargas`, `conferencias`, `cotizar` y `precios` solo donde se usan).
