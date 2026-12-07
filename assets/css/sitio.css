@@ -534,6 +534,8 @@ footer .legal { border-top-color: #1d1d1f; }
   .brand span { display: none; }
   .contacto-grid { padding: 64px 0; gap: 40px; }
   .plan { padding: 28px 24px; }
+  .periodo { max-width: 100%; }
+  .periodo button { padding: 10px 14px; font-size: 14px; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { .camino { transition: none; } }
 
