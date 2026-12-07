@@ -1,4 +1,4 @@
-/* Interruptor 1 año / 3 años de la tabla de precios del software */
+/* Interruptor mensual / 1 año / 3 años de la tabla de precios del software */
 (function() {
   var botones = document.querySelectorAll('.periodo button');
   if (!botones.length) return;
