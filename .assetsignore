@@ -6,3 +6,7 @@ servidor-local.ps1
 Ver sitio en local.bat
 .git
 .github
+
+# Documentación interna en markdown: no debe publicarse
+*.md
+docs/
