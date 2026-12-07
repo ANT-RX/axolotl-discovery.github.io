@@ -4,5 +4,7 @@
   "compatibility_date": "2026-10-28",
   "assets": {
     "directory": "./"
-  }
+  },
+  // Requerido por "wrangler preview" en los builds de ramas (PR) de Cloudflare
+  "previews": {}
 }
