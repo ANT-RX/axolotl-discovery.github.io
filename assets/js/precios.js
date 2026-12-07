@@ -1,8 +1,9 @@
-/* Interruptor 1 año / 3 años de la tabla de precios del software */
+/* Interruptor mensual / 1 año / 3 años de la tabla de precios del software */
 (function() {
   var botones = document.querySelectorAll('.periodo button');
   if (!botones.length) return;
   var P = {
+    mes:  { plus: ['$8', 'USD al mes · se cobra cada mes'], completo: ['$19.90', 'USD al mes · se cobra cada mes'], lab: ['$49', 'USD al mes · se cobra cada mes'] },
     uno:  { plus: ['$80', 'USD al año'], completo: ['$199', 'USD al año'], lab: ['$490', 'USD al año'] },
     tres: { plus: ['$180', 'USD por 3 años · equivale a $60 al año'], completo: ['$449', 'USD por 3 años · equivale a $150 al año'], lab: ['$1,099', 'USD por 3 años · equivale a $366 al año'] }
   };

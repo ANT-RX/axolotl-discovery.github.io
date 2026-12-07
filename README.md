@@ -22,7 +22,7 @@ Sitio estático, sin build. Cada página vive en su carpeta con un `index.html` 
 - Para añadir una página: crea `nueva/index.html` copiando una existente, agrégala al menú y a `sitemap.xml`.
 - Las rutas de los JSON pueden escribirse como `assets/...` o `./assets/...`: el sitio las convierte a rutas absolutas.
 - **Redes sociales:** los iconos de LinkedIn e Instagram están en `index.html` y `contacto/index.html` (bloque `class="sigue"`).
-- **Precios del software:** están escritos en `descargas/index.html` y en `assets/js/precios.js` (valores 1 año / 3 años).
+- **Precios del software:** están escritos en `descargas/index.html` y en `assets/js/precios.js` (valores mensual / 1 año / 3 años).
 - Tipografía de títulos: Michroma (Google Fonts), alternativa libre a Anurati.
 
 
