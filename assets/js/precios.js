@@ -5,7 +5,7 @@
   var P = {
     mes:  { plus: ['$8', 'USD al mes · se cobra cada mes'], completo: ['$19.90', 'USD al mes · se cobra cada mes'], lab: ['$54.90', 'USD al mes · se cobra cada mes'] },
     uno:  { plus: ['$80', 'USD al año'], completo: ['$199', 'USD al año'], lab: ['$549', 'USD al año'] },
-    tres: { plus: ['$180', 'USD por 3 años · equivale a $60 al año'], completo: ['$449', 'USD por 3 años · equivale a $150 al año'], lab: ['$1,249', 'USD por 3 años · equivale a $416 al año'] }
+    tres: { plus: ['$192', 'USD por 3 años · equivale a $64 al año'], completo: ['$479', 'USD por 3 años · equivale a $160 al año'], lab: ['$1,319', 'USD por 3 años · equivale a $440 al año'] }
   };
   function poner(modo) {
     botones.forEach(function(b) { b.setAttribute('aria-pressed', b.getAttribute('data-modo') === modo ? 'true' : 'false'); });
